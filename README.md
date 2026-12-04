@@ -1,5 +1,9 @@
 # aa-invariants
 
+![License: MIT](https://img.shields.io/badge/license-MIT-green)
+![Node](https://img.shields.io/badge/node-22-brightgreen)
+![Maintained by](https://img.shields.io/badge/maintained%20by-Vexhive-blueviolet)
+
 Independent invariant probes for **Obyte-style autonomous agents (AAs)**, plus
 the environment recipe for hosts where the `aa-testkit` devnet refuses to form.
 
